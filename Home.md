@@ -71,6 +71,12 @@ Deleted the book
 
 ![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(354).png?raw=true)
 
+Mongo compass data.
+
+![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(355).png?raw=true)
+
+![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(356).png?raw=true)
+
 
 ICP Source Code:https://github.com/UMKC-APL-WebMobileProgramming/ICP7-RithinPaul-Stack
 
