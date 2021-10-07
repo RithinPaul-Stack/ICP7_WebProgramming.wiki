@@ -53,11 +53,19 @@ Outputs:
 
 ![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(349).png?raw=true)
 
+Editing operartion.
+
 ![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(350).png?raw=true)
+
+Updated the details of the book.
 
 ![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(351).png?raw=true)
 
+Delete operation.
+
 ![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(352).png?raw=true)
+
+Deleted the book
 
 ![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(353).png?raw=true)
 
