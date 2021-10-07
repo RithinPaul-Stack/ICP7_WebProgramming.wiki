@@ -49,6 +49,8 @@ Finally, I have changed the UI for the library management system application.
 
 ![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(348).png?raw=true)
 
+Outputs:
+
 ![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(349).png?raw=true)
 
 ![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(350).png?raw=true)
