@@ -1,15 +1,14 @@
 Welcome to the ICP7_WebProgramming wiki!
 
+Here we are going to walk through Library Management System.
 
-First i have installed the MongoDB and node.js as mentioned and downloaded the source code from link provided.
+First I have installed MongoDB and Node.js as mentioned and downloaded the source code from link provided.
 
-The source contains everything for building a web application for library management system. We were asked to add the update and delete functionality for the application.
+Updated the book.js in routes folder to provide the navigation between the pages and for Update and Delete functions.
 
-I have updated the book.js in routes folder to provide the navigation between the pages.
+Also, Updated the book-edit.html and book-edit.ts components so that book details can be edited and deleted.
 
-I have updated the book-edit.html and book-edit.ts components so that book details can be edited and deleted.
 
-Then i have started the MongoDB server and installed the node modules and started the node server. The web page can be seen on localhost 3000 port.
 
 Finally, I have changed the UI for the library management system application.
 
