@@ -1,6 +1,6 @@
 Welcome to the ICP7_WebProgramming wiki!
 
-Here we are going to walk through Library Management System.
+Here we are going to walk through Library Management System Application.
 
 First I have installed MongoDB and Node.js as mentioned and downloaded the source code from link provided.
 
@@ -8,9 +8,7 @@ Updated the book.js in routes folder to provide the navigation between the pages
 
 Also, Updated the book-edit.html and book-edit.ts components so that book details can be edited and deleted.
 
-
-
-Finally, I have changed the UI for the library management system application.
+Finally, The UI has been changed accordingly for the library management system application.
 
 ![](https://github.com/RithinPaul-Stack/ICP7_WebProgramming/blob/main/Documentation/Screenshot%20(331).png?raw=true)
 
